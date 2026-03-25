@@ -2,52 +2,140 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Team Everest - 1 Place for all your Volunteering needs</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Connect | Make a Difference</title>
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-size: 1.5rem; font-weight: bold; color: #e63946; }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #1d3557;
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1524069290683-0457abfe42c3?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+
+        .btn {
+            background: #e63946;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background: #c1121f; }
+
+        /* Impact Section */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 50px 10%;
+            background: #f1faee;
+            text-align: center;
+        }
+
+        .stat-card h3 { font-size: 2.5rem; color: #457b9d; margin-bottom: 0; }
+
+        /* Contact Section */
+        .contact {
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        footer {
+            background: #1d3557;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
 </head>
 <body>
-    <header id="SITE_HEADER">
-        <nav>
-            <div class="logo">Team Everest</div>
-            <ul>
-                <li><a href="/about">About Us</a></li>
-                <li><a href="/events">Events</a></li>
-                <li><a href="/scholarship">Scholarship</a></li>
-                <li><a href="/csr">CSR</a></li>
-            </ul>
-            <div class="actions">
-                <button class="volunteer-btn">Volunteer</button>
-                <button class="donate-btn">Donate</button>
-            </div>
-        </nav>
+
+    <nav>
+        <div class="logo">HELP EVEREST</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Events</a>
+            <a href="#">Scholarships</a>
+            <a href="#" class="btn" style="padding: 8px 15px;">Donate</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Small Steps, Big Impact</h1>
+        <p>Join 1 Lakh+ volunteers making education accessible for everyone.</p>
+        <a href="#volunteer" class="btn">Become a Volunteer</a>
     </header>
 
-    <main id="PAGES_CONTAINER">
-        
-        <section class="hero-section">
-            <h1>Looking to Volunteer?</h1>
-            <p>Team Everest is your ONE stop place for all your Volunteering needs.</p>
-            <button>See our Events</button>
-        </section>
+    <section class="stats">
+        <div class="stat-card">
+            <h3>1M+</h3>
+            <p>Children Impacted</p>
+        </div>
+        <div class="stat-card">
+            <h3>30+</h3>
+            <p>Countries Reached</p>
+        </div>
+        <div class="stat-card">
+            <h3>100k+</h3>
+            <p>Verified Volunteers</p>
+        </div>
+    </section>
 
-        <section class="impact-stats">
-            <div class="stat-item">1 Lakh Volunteers Inspired</div>
-            <div class="stat-item">1 Million Children Impacted</div>
-        </section>
+    <section id="volunteer" class="contact">
+        <h2>Start Your Journey</h2>
+        <p>Interested in mentoring or teaching? Drop your email below.</p>
+        <form style="margin-top: 20px;">
+            <input type="email" placeholder="Enter your email" style="padding: 10px; width: 250px; border: 1px solid #ccc; border-radius: 4px;">
+            <button type="submit" class="btn" style="border: none; cursor: pointer;">Join Now</button>
+        </form>
+    </section>
 
-        <section class="mentorship">
-            <h2>Job Readiness Skills for Girls</h2>
-            <p>Mentor a college girl via phone calls.</p>
-            <a href="#">Know more & Signup</a>
-        </section>
-    </main>
-
-    <div class="whatsapp-widget">
-        <a href="https://wa.me/...">Whatsapp Us</a>
-    </div>
-
-    <footer id="SITE_FOOTER">
-        <p>Chennai, India | Registered Non-Profit in India & USA</p>
+    <footer>
+        <p>&copy; 2026 Volunteer Connect. Built for Purpose.</p>
     </footer>
+
 </body>
 </html>
